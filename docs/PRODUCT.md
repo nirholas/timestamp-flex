@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Create a compact, independently verifiable bragging-rights timestamp payload.
+Wrap your text in a hashed JSON `claim` record with a local `createdAt` time and show how it sizes against the 4,096-byte Solana transaction v1 limit. The timestamp is the browser clock, not a block time.
 
 ## User flow
 

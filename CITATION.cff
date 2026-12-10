@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "timestamp-flex"
-abstract: "Create a compact, independently verifiable bragging-rights timestamp payload."
+abstract: "Static browser tool that wraps your text in a SHA-256 hashed JSON claim with a browser-clock createdAt and a byte meter against Solana's 4,096-byte v1 limit. It is not a trusted timestamp: nothing is read from or written to the chain, and nothing is signed."
 repository-code: "https://github.com/nirholas/timestamp-flex"
-url: "https://three.ws"
+url: "https://nirholas.github.io/timestamp-flex/"
 authors:
   - name: three.ws
     website: "https://three.ws"
